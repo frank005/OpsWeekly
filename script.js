@@ -12,8 +12,8 @@ const fill = document.getElementById("fill");
 // Set Worker
 const timerWorker = new Worker("timer.js");
 // VARS
-let timer = 120;
-let totalTime = 120;
+let timer = 270;
+let totalTime = 270;
 let countdown;
 let day = new Date().getDate();
 let month = new Date().getMonth();
@@ -21,17 +21,20 @@ let month = new Date().getMonth();
 headerOne.innerText += "SA Weekly " + parseInt(month + 1) + "/" + day;
 
 let namesListToGo = [
-  "Aleksey",
-  "Amar",
-  "Ben",
-  "Blaise",
-  "Frank",
-  "Brent",
-  "Jay",
-  "Kate",
-  // "Monica",
-  "Ryan",
-  "TJ",
+  "Data - Bryce & Vince",
+  "Finance - Arsalan",
+  "Finance - Brian",
+  "Revenue - Tony W",
+  "Revenue - Andrew",
+  "Legal - Fifa",
+  "BDR - John",
+  "Marketing & Ecosystems - Claudia",
+  "POPS - Joe & Brad",
+  "Product - Patrick & Lance",
+  "AppBuilder - Sid",
+  "DE - Hermes",
+  "Data and Protection - Caitlyn & Ramana",
+  "Solutions and Tech - Shankara & Blaise"
 ];
 
 let namesListDone = [];
